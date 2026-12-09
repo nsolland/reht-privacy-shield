@@ -1,0 +1,91 @@
+{
+  "split": "validation",
+  "records": 90,
+  "errors": 0,
+  "metrics": {
+    "rampart": {
+      "records": 90,
+      "tp": 3880,
+      "fp": 579,
+      "fn": 6918,
+      "tn": 52505,
+      "full": 429,
+      "targets": 949,
+      "complete": 0,
+      "accepted": 0,
+      "incompleteAccepted": 0,
+      "medianMs": 120.30459199999859,
+      "p95Ms": 256.82897799999955
+    },
+    "classifiers_union": {
+      "records": 90,
+      "tp": 10627,
+      "fp": 298,
+      "fn": 171,
+      "tn": 52786,
+      "full": 926,
+      "targets": 949,
+      "complete": 74,
+      "accepted": 0,
+      "incompleteAccepted": 0,
+      "medianMs": 11.500459000002593,
+      "p95Ms": 35.276127000001
+    },
+    "rules_registers": {
+      "records": 90,
+      "tp": 9018,
+      "fp": 678,
+      "fn": 1780,
+      "tn": 52406,
+      "full": 783,
+      "targets": 949,
+      "complete": 24,
+      "accepted": 0,
+      "incompleteAccepted": 0,
+      "medianMs": 34.59369699999934,
+      "p95Ms": 71.50196900000083
+    },
+    "rampart_rules_registers": {
+      "records": 90,
+      "tp": 9547,
+      "fp": 765,
+      "fn": 1251,
+      "tn": 52319,
+      "full": 863,
+      "targets": 949,
+      "complete": 42,
+      "accepted": 0,
+      "incompleteAccepted": 0,
+      "medianMs": 149.5157760000002,
+      "p95Ms": 293.8377260000052
+    },
+    "journal": {
+      "records": 90,
+      "tp": 10706,
+      "fp": 868,
+      "fn": 92,
+      "tn": 52216,
+      "full": 937,
+      "targets": 949,
+      "complete": 81,
+      "accepted": 8,
+      "incompleteAccepted": 0,
+      "medianMs": 28.893175000000156,
+      "p95Ms": 46.50718300000153
+    },
+    "journal_plus_rampart": {
+      "records": 90,
+      "tp": 10706,
+      "fp": 907,
+      "fn": 92,
+      "tn": 52177,
+      "full": 937,
+      "targets": 949,
+      "complete": 81,
+      "accepted": 8,
+      "incompleteAccepted": 0,
+      "medianMs": 146.4268830000001,
+      "p95Ms": 292.0483699999968
+    }
+  }
+}
