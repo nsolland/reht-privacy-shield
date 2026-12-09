@@ -1,12 +1,5 @@
-# REHT Privacy Shield — free public preview 0.9.0
+# REHT Privacy Shield has moved
 
-Free offline prompt-screening assistant for Chrome/Chromium. No account, subscription, API key or telemetry. Paste synthetic or ordinary non-confidential text into the extension, scan locally, inspect the result and explicitly review before copying. The included quantized Rampart model and rule engine run on the device. Original text, temporary pseudonym mappings and optional extra terms are held in the panel session; no extension storage or host permissions are requested. Clear the session or close the panel to discard them. Copies enter the operating system clipboard; protect them accordingly.
+The official project, research results and free download are now maintained by REHT Research Group at https://github.com/rrglab/reht-privacy-shield.
 
-**Limitations:** This is a best-effort public preview, not anonymization, DLP or a clinical tool. Some sensitive details may remain. Do not use for real patient records, confidential or regulated information. No automatic send, website scanning, site integration or file coverage. The review checkbox gates the Copy button, not manual clipboard use. Local reply restoration must remain private. Do not rely on this preview as a security boundary.
-
-Installation: [download the release ZIP](https://github.com/nsolland/reht-privacy-shield/releases/download/v0.9.0/reht-privacy-shield-0.9.0.zip), extract it, open chrome://extensions, enable Developer mode, select Load unpacked and choose the extracted folder containing manifest.json. Pin the extension and open the side panel. No Chrome Web Store listing yet.
-
-The packaged extension has been tested on Chromium with its bundled model and zero observed HTTP(S) requests. See NOTICE for third-party attribution. The separate REHT-trained Norwegian clinical research models are not bundled or distributed in this preview.
-
-## Norwegian PII research (separate from this download)
-In a paired synthetic clinical benchmark (670 texts, 2,360 annotated identifiers), our experimental trained Norwegian classifier pair covered 2,133/2,360 identifiers; the combined research engine covered 2,276/2,360. Rampart alone covered 1,033/2,360 with the existing whole-word adapter. The data were reused, not independently blind-validated; these are annotated-span coverage values, not claims of anonymization or clinical fitness. Three incompletely masked texts passed the experimental gate. No Runa comparison was performed. The original trained weights are withheld pending clarification of training-data redistribution rights. See [aggregate results and methodology](research/). The free extension uses Rampart and rules, not the experimental clinical classifiers.
+This repository is retained as a historical redirect; use the new repository for updates.
